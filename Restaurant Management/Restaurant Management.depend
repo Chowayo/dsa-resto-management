@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1760598535 source:e:\2nd year\data structure\final project\restaurant management\main.cpp
+	<iostream>
+	<cstdlib>
+	<vector>
+	<string>
+	<queue>
+	<stack>
+	<map>
+	<set>
+	<iomanip>
+	<limits>
+	<algorithm>
+
